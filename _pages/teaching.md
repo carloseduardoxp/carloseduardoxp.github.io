@@ -10,7 +10,7 @@ author_profile: true
 ### 1 - [Internet Systems Technology Undergraduate](https://iftm.edu.br/cursos/uberlandiacentro/tecnologo/sistemas-para-internet/)
 
 - **Coordinator**: August 2015 to February 2018.
-- **Advisor**: 44 undergraduate students' final projects (5 theses and 39 supervised internships).
+- **Advisor**: 45 undergraduate students' final projects (5 theses and 40 supervised internships).
 - **Courses Taught**:
   - 2026 (2nd semester): Distributed Systems, Microservices and NoSQL Back-End Project
   - 2026 (1st semester): Monolithic Back-End Project with ORM, Database Advanced
@@ -64,6 +64,7 @@ author_profile: true
 
 ### 4 - [Technical Course in Systems Development Integrated with High School Education](https://iftm.edu.br/cursos/uberlandiacentro/tecnico-integrado/desenvolvimento-de-sistemas/)
 
+- **Advisor**: 4 high school scientific initiation students (BIC-Jr).
 - **Courses Taught**:
   - 2026 (1st and 2nd semester): Systems Analysis, PCU extension course "Artificial Intelligence Applied to Software Engineering", PCU extension course "From Atari to PS5: Learning Computing Through Video Games"
   - 2025 (1st and 2nd semester): Systems Analysis, Introduction to Computing and Web Design Fundamentals II
