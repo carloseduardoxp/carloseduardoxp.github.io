@@ -7,6 +7,7 @@ author_profile: true
 
 ## Conference Organization
 
+- **(upcoming) Organizing comittee**, VEM 2027.
 - **Co-Chair**, [CBSoft no Ensino Médio 2026](https://cbsoft2026.ime.usp.br/pt/cbsoft/organization/)
 - **Web Co-Chair**, [ICPC 2026 Organization](https://conf.researchr.org/committee/icpc-2026/icpc-2026-organizing-committee).
 - **Member Volunteer**, ICSME 2023 Organization (Uniandes, 2023).
@@ -16,8 +17,8 @@ author_profile: true
 ---
 
 ## Article Reviewer
+- **IEEE Transactions on Software Engineering** (2023, 1 paper - 2026, 1 paper).
 - **Empirical Software Engineering (EMSE)** (2026, 1 paper).
-- **IEEE Transactions on Software Engineering** (2023, 1 paper).
 
 ---
 
